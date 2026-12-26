@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_top_ps2_vga_behav/xsimk.exe -simmode gui -wdb tb_top_ps2_vga_behav.wdb -simrunnum 0 -socket 49221
+Design successfully loaded
+Design Loading Memory Usage: 8144 KB (Peak: 8144 KB)
+Design Loading CPU Usage: 31 ms

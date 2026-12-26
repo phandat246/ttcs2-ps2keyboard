@@ -1,0 +1,16 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../ps2_vga.srcs/sources_1/new/font_rom.v" \
+"../../../../ps2_vga.srcs/sources_1/new/ps2_decoder.v" \
+"../../../../ps2_vga.srcs/sources_1/new/ps2_rx.v" \
+"../../../../ps2_vga.srcs/sources_1/new/text_buf.v" \
+"../../../../ps2_vga.srcs/sources_1/new/top_ps2_vga.v" \
+"../../../../ps2_vga.srcs/sources_1/new/vga_sync.v" \
+"../../../../ps2_vga.srcs/sources_1/new/vga_text.v" \
+"../../../../ps2_vga.srcs/sim_1/new/tb_top_ps2_vga.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

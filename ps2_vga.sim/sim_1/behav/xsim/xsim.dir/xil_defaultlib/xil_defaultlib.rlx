@@ -1,0 +1,15 @@
+0.7
+2020.2
+Oct 14 2022
+05:20:55
+C:/Users/phand/Downloads/ps2_vga/ps2_vga.sim/sim_1/behav/xsim/glbl.v,1665704903,verilog,,,,glbl,,,,,,,,
+C:/Users/phand/Downloads/ps2_vga/ps2_vga.srcs/sim_1/new/tb_ps2_decoder.v,1797576898,verilog,,,,tb_ps2_decoder,,,,,,,,
+C:/Users/phand/Downloads/ps2_vga/ps2_vga.srcs/sim_1/new/tb_top_ps2_vga.v,1797964505,verilog,,,,tb_top_ps2_vga,,,,,,,,
+C:/Users/phand/Downloads/ps2_vga/ps2_vga.srcs/sim_1/new/tb_vga_sync.v,1797359527,verilog,,,,tb_vga_sync,,,,,,,,
+C:/Users/phand/Downloads/ps2_vga/ps2_vga.srcs/sources_1/new/font_rom.v,1797671355,verilog,,C:/Users/phand/Downloads/ps2_vga/ps2_vga.srcs/sources_1/new/ps2_decoder.v,,font_rom,,,,,,,,
+C:/Users/phand/Downloads/ps2_vga/ps2_vga.srcs/sources_1/new/ps2_decoder.v,1797577111,verilog,,C:/Users/phand/Downloads/ps2_vga/ps2_vga.srcs/sources_1/new/ps2_rx.v,,ps2_decoder,,,,,,,,
+C:/Users/phand/Downloads/ps2_vga/ps2_vga.srcs/sources_1/new/ps2_rx.v,1797671355,verilog,,C:/Users/phand/Downloads/ps2_vga/ps2_vga.srcs/sources_1/new/text_buf.v,,ps2_rx,,,,,,,,
+C:/Users/phand/Downloads/ps2_vga/ps2_vga.srcs/sources_1/new/text_buf.v,1797671355,verilog,,C:/Users/phand/Downloads/ps2_vga/ps2_vga.srcs/sources_1/new/top_ps2_vga.v,,text_buf,,,,,,,,
+C:/Users/phand/Downloads/ps2_vga/ps2_vga.srcs/sources_1/new/top_ps2_vga.v,1797671355,verilog,,C:/Users/phand/Downloads/ps2_vga/ps2_vga.srcs/sources_1/new/vga_sync.v,,top_ps2_vga,,,,,,,,
+C:/Users/phand/Downloads/ps2_vga/ps2_vga.srcs/sources_1/new/vga_sync.v,1797359527,verilog,,C:/Users/phand/Downloads/ps2_vga/ps2_vga.srcs/sources_1/new/vga_text.v,,vga_sync,,,,,,,,
+C:/Users/phand/Downloads/ps2_vga/ps2_vga.srcs/sources_1/new/vga_text.v,1797671355,verilog,,C:/Users/phand/Downloads/ps2_vga/ps2_vga.srcs/sim_1/new/tb_top_ps2_vga.v,,vga_text,,,,,,,,
