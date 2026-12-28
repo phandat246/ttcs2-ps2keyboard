@@ -88,10 +88,11 @@ Mọi ràng buộc thời gian đều đạt ở 100 MHz.
 | BUFGCTRL | 1 | 32 |
 
 ### 3.3 Kiểm tra trên kit
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/bf660012-2821-421b-ab9a-bc194238146d" />
 
 Gõ từ bàn phím PS/2 thật, màn hình VGA hiển thị đúng chuỗi ký tự (ví dụ `dt070207`) kèm con trỏ nhấp nháy. 
-![Phần cứng](images/test/test_mach.jpg)
-![Màn hình VGA](images/test/test_man_hinh.jpg)
+<img width="864" height="1152" alt="image" src="https://github.com/user-attachments/assets/b0b99d06-7c8f-4b76-9e61-f03d6eac9107" />
+
 
 ## 4. Cách chạy lại
 
