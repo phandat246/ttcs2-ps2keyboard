@@ -62,11 +62,7 @@ Gán chân VGA và điều khiển (xem `constraints/arty_a7_35t.xdc`):
 | `sim/tb_vga_text.v` | 2 000 000 điểm ảnh khớp với phông chữ, hsync/vsync khớp đường ống |
 | `sim/tb_top_ps2_vga.v` | Gõ "Hello VGA", Enter, "ps2 123": bộ nhớ ký tự và con trỏ đúng |
 
-Hướng dẫn chạy và danh sách tín hiệu cho cửa sổ sóng: `sim/HUONG_DAN_TESTBENCH.md`.
 
-![ps2_decoder](images/simulation/sim_decoder_vivado.png)
-![vga_sync](images/simulation/sim_vga_sync_vivado.png)
-![top](images/simulation/sim_top_vivado.png)
 
 ### 3.2 Tổng hợp và thời gian (Vivado 2022.2, xc7a35ticsg324-1L)
 
