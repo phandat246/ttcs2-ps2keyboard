@@ -5,6 +5,7 @@
 - **Học phần:** Thực tập cơ sở 2
 - **Sinh viên thực hiện:** Phan Tiến Đạt, lớp L02, Khoa Điện tử Vi mạch, Học viện Kỹ thuật Mật mã
 - **Giảng viên hướng dẫn:** ThS. Nguyễn Thanh Ngọc
+- **Video demo:** https://drive.google.com/drive/folders/1K33zOhPNgZLB78v_n58iQsW3-PMrcVlR?usp=sharing
 
 ## 1. Tổng quan thiết kế
 
@@ -86,7 +87,9 @@ Mọi ràng buộc thời gian đều đạt ở 100 MHz.
 <img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/bf660012-2821-421b-ab9a-bc194238146d" />
 
 Gõ từ bàn phím PS/2 thật, màn hình VGA hiển thị đúng chuỗi ký tự (ví dụ `dt070207`) kèm con trỏ nhấp nháy. 
-<img width="864" height="1152" alt="image" src="https://github.com/user-attachments/assets/b0b99d06-7c8f-4b76-9e61-f03d6eac9107" />
+
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/fe6476ae-5956-4ca5-b39e-c7c25fa52872" />
+
 
 
 ## 4. Cách chạy lại
