@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Sun Dec 20 00:46:53 2026
+# Process ID: 5008
+# Current directory: C:/Users/phand/Downloads/ps2_vga/ps2_vga.runs/synth_1
+# Command line: vivado.exe -log top_ps2_vga.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_ps2_vga.tcl
+# Log file: C:/Users/phand/Downloads/ps2_vga/ps2_vga.runs/synth_1/top_ps2_vga.vds
+# Journal file: C:/Users/phand/Downloads/ps2_vga/ps2_vga.runs/synth_1\vivado.jou
+# Running On: WINDOWS-ISC09GL, OS: Windows, CPU Frequency: 2712 MHz, CPU Physical cores: 4, Host memory: 34200 MB
+#-----------------------------------------------------------
+source top_ps2_vga.tcl -notrace
