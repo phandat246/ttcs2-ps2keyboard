@@ -5,7 +5,6 @@
 - **Học phần:** Thực tập cơ sở 2
 - **Sinh viên thực hiện:** Phan Tiến Đạt, lớp L02, Khoa Điện tử Vi mạch, Học viện Kỹ thuật Mật mã
 - **Giảng viên hướng dẫn:** ThS. Nguyễn Thanh Ngọc
-- **Video demo:** _(dán link YouTube khi có)_
 
 ## 1. Tổng quan thiết kế
 
