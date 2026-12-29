@@ -1,4 +1,4 @@
-// Testbench he thong: gia lap ban phim go "Hello VGA" <Enter> "ps2 123", roi luu 1 khung hinh ra frame.hex
+
 module tb_top_ps2_vga;
     reg clk = 0, rst = 1, ps2_clk = 1, ps2_data = 1;
     wire [3:0] r, g, b; wire hs, vs;
@@ -36,7 +36,7 @@ module tb_top_ps2_vga;
         key(8'h16); key(8'h1E); key(8'h26);                            // 1 2 3
     end
 
-    // Luu khung hinh: tre toa do 3 clock cho khop pipeline vga_text
+    
     reg [9:0] x1, x2, x3, y1, y2, y3; reg v1, v2, v3;
     reg [11:0] img [0:307199];
     integer n, fd;
