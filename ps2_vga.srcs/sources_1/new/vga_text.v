@@ -1,5 +1,3 @@
-// vga_text.v - Tao pixel van ban: o ky tu 8x16, 80x30 o tren man 640x480.
-// Pipeline 3 clock (text_buf -> font_rom -> pixel); hsync/vsync tre cung 3 clock cho khop.
 module vga_text (
     input  wire        clk,
     input  wire [9:0]  x,
