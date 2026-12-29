@@ -12,7 +12,7 @@ module tb_vga_sync;
 
     initial begin
         #100 rst = 0;
-        #40_000_000 $finish;           // ch?y 40 ms (kho?ng 2 khung hình)
+        #40_000_000 $finish;           
     end
 
     time t_h = 0, t_v = 0;
