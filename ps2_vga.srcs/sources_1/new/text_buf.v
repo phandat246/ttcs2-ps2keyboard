@@ -1,18 +1,17 @@
-// text_buf.v - Bo nho van ban 80x30 ky tu + con tro. Nhan ascii/key_valid tu ps2_decoder.
 // Enter (0D): xuong dong. Backspace (08): lui 1 o va xoa. Het man hinh thi quay ve dong dau (khong cuon).
 module text_buf (
     input  wire        clk,
     input  wire        rst,
     input  wire        key_valid,
     input  wire [7:0]  ascii,
-    input  wire [11:0] rd_addr,     // dia chi doc cho VGA: y_cell*80 + x_cell
-    output reg  [6:0]  rd_data,     // ky tu doc ra (tre 1 clock)
-    output reg  [6:0]  cur_x,       // 0..79
-    output reg  [4:0]  cur_y        // 0..29
+    input  wire [11:0] rd_addr,
+    output reg  [6:0]  rd_data,     
+    output reg  [6:0]  cur_x,       
+    output reg  [4:0]  cur_y       
 );
     reg [6:0] mem [0:2399];
     integer i;
-    initial for (i = 0; i < 2400; i = i + 1) mem[i] = 7'h20;   // toan khoang trang
+    initial for (i = 0; i < 2400; i = i + 1) mem[i] = 7'h20;   
 
     function [11:0] addr(input [4:0] yy, input [6:0] xx);
         addr = yy * 12'd80 + xx;
@@ -39,7 +38,7 @@ module text_buf (
                     cur_x <= 7'd79;
                     mem[addr(cur_y - 5'd1, 7'd79)] <= 7'h20;
                 end
-            end else begin                                    // ky tu in duoc
+            end else begin                                    
                 mem[addr(cur_y, cur_x)] <= ascii[6:0];
                 if (cur_x == 7'd79) begin
                     cur_x <= 0;
