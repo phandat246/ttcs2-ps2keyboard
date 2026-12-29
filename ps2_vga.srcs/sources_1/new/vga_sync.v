@@ -25,7 +25,7 @@ module vga_sync (
         end
     end
 
-    // Sync tích c?c th?p
+   
     always @(posedge clk) begin
         hsync <= ~(h >= 656 && h < 752);   // 640+16 .. 640+16+96
         vsync <= ~(v >= 490 && v < 492);   // 480+10 .. 480+10+2
